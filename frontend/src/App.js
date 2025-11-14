@@ -85,7 +85,7 @@ function App() {
         </header>
 
         {/* Main Content */}
-        <main className=\"p-8\">
+        <main className="p-8">
           {activeTab === 'overview' && <Overview />}
           {activeTab === 'tasks' && (
             <TaskList 
